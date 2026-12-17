@@ -1,4 +1,2 @@
-```sh
-npm ci
-npm run dev
-```
+    npm ci
+    npm run dev

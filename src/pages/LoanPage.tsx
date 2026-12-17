@@ -1,4 +1,5 @@
-﻿import card from '../assets/platinum-card.jpg';
+﻿import { CardApplication } from './CardApplication';
+import card from '../assets/platinum-card.jpg';
 import logo from '../assets/neoflex.png';
 import money from '../assets/money.svg';
 import calendar from '../assets/calendar.svg';
@@ -181,6 +182,7 @@ export function LoanPage() {
             ))}
           </ol>
         </section>
+        <CardApplication />
       </main>
       <Footer />
     </>
